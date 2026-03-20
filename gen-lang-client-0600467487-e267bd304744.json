@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "gen-lang-client-0600467487",
+  "private_key_id": "e267bd304744fcc12b01df983987690e2756298c",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQC5+Uq5FK85w45J\nj9+2IoZPYcwxX7PZbCbpw9OYaLmgOmQ2xXa9SwQU2O06uaaPJe2vE88pAu8Vu4Ee\ncWOaIVKhWAULCHVbjIqoWglsAAD44iI9Rpggpi/2VdB2XYMXXnvn7d6sSybbuF4t\nguC5+p91FVm/yCcf5XtL0oSJrje8M1q0abegoUD9M4uFo2L8NhW1bmJTOapabb6+\n2S+96Oj/TNTBc9zPjlLNKqFoUllaOJIEHry+cdYqEbwCFti0XiJPb8tF75zAyqGD\nmtEsjOmbeC9Il934iK9SsRZ+XoJlBdaNvT4YVo++AcRvMKCX3LTPDJfY6eKbfdh6\nFm7rPJghAgMBAAECggEAMKnf+LBF7cqTKAKi2mkMVidUJDNTv3gCcrcQXlhBAoFl\nCcP//yZrCf19jhlYUSrumBqJ4cRnxXsMHWg0VPeVRKzgnPN4qh0Lh2QQBRe3KWka\n5ofbdOens0DfTKnJjMrnh1gCJXmA0Ivc8PHHVkMTiLKuinWYb0tASSXsEo7o/LDN\nQGqWRX51BI5oaFswWrTVDZpITqU4AL3YOMMgOWdtblRQE/8ye5nfcyMYkiMBi3Lx\nTz2de9o4gKfw3Dbd0FFOcHQinGqnp55RjLi1K4ucEy8MzSgpNJDjvb2rzmvttA+8\nx8VxCPP2DR8DHieX2UtOdSkPRVKN+UFB6TjU+cMzRQKBgQDb3UdPYUYDNm5epptR\nn7hPndDDcjUHib6jlKUJRbWtjGw4yTNmpU4CEerINU+Mx4VHPhgpy5CHlHeHmngV\ntWPquDUnkobksn286VvZPW4Xzghja2Td9cfZPBIbWxFjCmA8Y/3XI9lpmkttYgLp\nbhmtMXiPtHyRwSfSFAkla4zJMwKBgQDYihQcYdvps6vEtQ9fNlj3CNyiC3cnYFLG\n7p71z7K/4OaDwH3ePvdJcknHp8iwcSKNz/gF+hCbw48bAov/LtHe1SB4QIyXAFAw\nhpEp4Rs2b2N3TxIInQSD4q4vOGIvGm9fBpbFZgQoWP1CY38aUQUmRUlTY3hym57A\nbIymU7ihWwKBgAWDD6Waz7GG7M9sp9otAeblEvXDaDbvKhtZv6Vy3PIj4hauXJ6H\nKGR+5H7ubzcdTWcS1HI/yzjK7RA2PCp3KLEauyJp1v3mx6Yzx3yzwI3SOX2clKPH\n5KG6ks2iw9XSzcTV0OhS2sF9/8QXP/FwNC6WXepkYPcae5AVtoD8qEPnAoGAOW2d\nWc2mSjvJcVjno8PBInsqMJvD1SCZs4Kzi9Oyv2rBF+4kM54VbVgvMxFPi2Pl2yBt\n0f/5CaZ6vJoXUO004dk6TEoqPx3pJoV52FaIJg6ynYDN8pTaDrQ+p+1XNNDY+qW/\ntMiSj7TSLho/KlaUfAriIIh/+D1HhBcF0lLf44MCgYBQa9Q7M+EmCjGHDKWZsRHi\nYHvytKQAwOD0HjE42ufZNa56JDmmcDVQSrorr3sbYWv85fNb5FVIxftHwc+fgIgi\nbkJIcJzrDy9PfoQ11MNP4OP9vilnBfcu5F7+ra+s5AZ74gMldDo3Jsc+PqzN2u++\nBtl07jPLD4j2CLHVTElFKg==\n-----END PRIVATE KEY-----\n",
+  "client_email": "vegprice@gen-lang-client-0600467487.iam.gserviceaccount.com",
+  "client_id": "116986293761238031153",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/vegprice%40gen-lang-client-0600467487.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
